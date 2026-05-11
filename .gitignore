@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.pdf
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+
+# Chroma
+chroma_db/
+
+# OS
+.DS_Store
+Thumbs.db
